@@ -6,7 +6,7 @@ I've run Imacra, my own technical delivery firm, for about 10 years: client disc
 
 ## Featured projects
 
-**[Nudge](https://github.com/cgbot7/Nudge)**
+**[Nudge](https://github.com/cg-builds/Nudge)**
 
 Pulls every cheat sheet and reference note into one Git-tracked library and surfaces the ones that match the project you're in, through a PowerShell prompt line, MCP tools for coding agents and a hotkey popup. Hybrid keyword and embedding search on local Ollama, a secret scan on every import, and an eval harness for model quality.
 
