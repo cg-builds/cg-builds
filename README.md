@@ -36,11 +36,17 @@ Reads the day's forecast and builds layered outfits from your own clothes. A loc
 
 `Python` `Streamlit` `Ollama` `Vision`
 
+**[Bookmarky](https://github.com/cg-builds/Bookmarky)**
+
+A Chrome extension that keeps bookmarks in an encrypted vault in your own browser: PBKDF2 and AES-GCM through the Web Crypto API, addresses hidden until you reveal them, auto lock, and saving while locked with an RSA-sealed inbox. Optional local Ollama helper tidies titles and suggests folders. Plain JavaScript, no libraries.
+
+`JavaScript` `Chrome extension` `Web Crypto` `Ollama`
+
 ## How I work
 
 - Local first, so data stays on the user's machine
 - The model proposes, code verifies: schema checks, grounding checks and rules around every model output
-- Every project ships with tests, docs that match the code, and recorded results
+- Every project ships with docs that match the code, a short captioned demo video, and tests and recorded results for the AI work
 - AI-assisted development with guardrails: shared agent instructions, a handoff file every agent reads, stop hooks and automated checks
 
 ## Contact
