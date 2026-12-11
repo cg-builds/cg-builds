@@ -18,7 +18,7 @@ A local job-hunt app: fit scoring, cover letters, an application tracker and aut
 
 `Node` `SQLite` `Local LLM` `Structured output`
 
-**Outings**
+**[Outings](https://github.com/cg-builds/outings)**
 
 Reads the public calendars of local libraries, museums and tourism sites and ranks events for one child by age, drive time, nap and past ratings. A local model reads only the pages with no feed, and a grounding check clears any field the source doesn't support. Extraction eval on 97 real listings across 4 local models.
 
@@ -30,7 +30,7 @@ Pulls every cheat sheet and reference note into one Git-tracked library and surf
 
 `TypeScript` `Node` `Rust / Tauri` `SQLite FTS5` `MCP` `Ollama`
 
-**Weather Wardrobe**
+**[Weather Wardrobe](https://github.com/cg-builds/weather-wardrobe)**
 
 Reads the day's forecast and builds layered outfits from your own clothes. A local vision model tags clothing photos, a text model proposes outfits, and fixed style rules check colour, pattern and formality. Photos never leave your PC.
 
