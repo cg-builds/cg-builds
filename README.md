@@ -1,6 +1,8 @@
 # Christian Garzaro
 
-**Solutions Architect, Applied AI** · Remote · AWS Certified AI Practitioner
+**Applied AI Solutions Consultant** · Remote · AWS Certified AI Practitioner
+
+See every project with a short video, and live demos for most of them, at **[cg-builds.com](https://cg-builds.com)**.
 
 I've run Imacra, my own technical delivery firm, for about 10 years: client discovery, web apps and database integrations. Now I build local-first AI tools: agent loops, MCP servers, evals, grounded extraction and retrieval that run on your own machine, with cloud models as an option instead of a requirement.
 
@@ -23,6 +25,12 @@ A local job-hunt app: fit scoring, cover letters, an application tracker and aut
 Reads the public calendars of local libraries, museums and tourism sites and ranks events for one child by age, drive time, nap and past ratings. A local model reads only the pages with no feed, and a grounding check clears any field the source doesn't support. Extraction eval on 97 real listings across 4 local models.
 
 `TypeScript` `Node` `SQLite` `Ollama` `Evals`
+
+**[Master view](https://github.com/cg-builds/master-view)** · [demo](https://cg-builds.com/tools/master-view/try/)
+
+One self-hosted board for every project, read from the STATUS.md file in each git repo. It ranks what to work on each day, five small agents flag replies, job follow-ups and server trouble, and every change on the board is one git commit that Undo can revert.
+
+`Python` `Git` `Docker` `Self-hosted`
 
 **[Nudge](https://github.com/cg-builds/Nudge)**
 
@@ -51,4 +59,4 @@ A Chrome extension that keeps bookmarks in an encrypted vault in your own browse
 
 ## Contact
 
-[LinkedIn](https://linkedin.com/in/christian-garzaro) · cg@imacra.com
+[cg-builds.com](https://cg-builds.com) · [LinkedIn](https://linkedin.com/in/christian-garzaro) · cg@imacra.com
