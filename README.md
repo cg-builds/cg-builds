@@ -22,7 +22,7 @@ A local job-hunt app: fit scoring, cover letters, an application tracker and aut
 
 **[Outings](https://github.com/cg-builds/outings)**
 
-Reads the public calendars of local libraries, museums and tourism sites and ranks events for one child by age, drive time, nap and past ratings. A local model reads only the pages with no feed, and a grounding check clears any field the source doesn't support. Extraction eval on 97 real listings across 4 local models. Also runs as a read-only [MCP server](https://github.com/cg-builds/outings-mcp) for local agents: qwen3:4b makes the right first tool call on 79 of 85 test questions and 36 of 50 held-out ones.
+Reads the public calendars of local libraries, museums and tourism sites and ranks events for one child by age, drive time, nap and past ratings. A local model reads only the pages with no feed, and a grounding check clears any field the source doesn't support. Extraction eval on 97 real listings across 4 local models. Also runs as a read-only [MCP server](https://github.com/cg-builds/outings-mcp) for local agents: qwen3:4b makes the right first tool call on 82 of 85 scored calls and 45 of 50 held-out ones.
 
 `TypeScript` `Node` `SQLite` `Ollama` `MCP` `Evals`
 
