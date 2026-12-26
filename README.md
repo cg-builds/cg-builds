@@ -20,6 +20,12 @@ A local job-hunt app: fit scoring, cover letters, an application tracker and aut
 
 `Node` `SQLite` `Local LLM` `Structured output`
 
+**[Site Audit](https://github.com/cg-builds/site-audit)** · [demo](https://cg-builds.com/tools/site-audit/try/)
+
+Audits a small business website the way a customer's phone sees it: 80 checks, each problem marked on a picture of the home page with its proof, a score you can tick fixes against, and a one page proposal from a local model that a claim checker keeps honest. 105 of 105 planted flaws found with no false alarms, then four fair tests on real local sites against frozen labels; the latest caught 9 of 16 flaws with no false alarm on 11 clean sites.
+
+`Node` `Playwright` `Lighthouse` `SQLite` `Ollama` `Evals`
+
 **[Outings](https://github.com/cg-builds/outings)**
 
 Reads the public calendars of local libraries, museums and tourism sites and ranks events for one child by age, drive time, nap and past ratings. A local model reads only the pages with no feed, and a grounding check clears any field the source doesn't support. Extraction eval on 97 real listings across 4 local models. Also runs as a read-only [MCP server](https://github.com/cg-builds/outings-mcp) for local agents: qwen3:4b makes the right first tool call on 82 of 85 scored calls and 45 of 50 held-out ones.
